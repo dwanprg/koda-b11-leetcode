@@ -1,5 +1,7 @@
 ## MINITASK LEETCODE
 
+Completing JavaScript tasks on LeetCode
+
 1. [2618] Check if Object Instance of Class
 2. [2619] Array Prototype Last
 3. [2620] Counter
