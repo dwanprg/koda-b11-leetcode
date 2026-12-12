@@ -10,3 +10,15 @@ Completing JavaScript tasks on LeetCode
 6. [2629] Function Composition
 7. [2634] Filter Elements From Array
 8. [2665] Counter II
+9. [2666] Allow One Function Call
+10. [2667] Create Hello World
+11. [2723] Add Two Promises
+12.
+13.
+14.
+15.
+16.
+17.
+18.
+19.
+20.
