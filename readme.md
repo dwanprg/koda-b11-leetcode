@@ -13,12 +13,5 @@ Completing JavaScript tasks on LeetCode
 9. [2666] Allow One Function Call
 10. [2667] Create Hello World
 11. [2723] Add Two Promises
-12.
-13.
-14.
-15.
-16.
-17.
-18.
-19.
-20.
+12. [2724] Sort By
+13. [2727] Is Object Empty
